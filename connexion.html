@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ola – Connexion</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/logo.css">
+</head>
+<body>
+<a class="skip" href="#go">Aller au contenu</a>
+<div id="app">
+<section class="screen on" id="auth">
+  <div class="waves"><div class="logo sym" role="img" aria-label="Ola" style="position:absolute;left:24px;top:22px;width:44px;color:#fff;z-index:2"></div><button class="xp" id="lg2" aria-haspopup="true" style="position:absolute;right:20px;top:20px;z-index:3;background:#ffffff22;color:#fff;border-color:#ffffff44" aria-label="Langue de l’application">🌐 Français ▾</button>
+    <svg class="w1" viewBox="0 0 400 160" preserveAspectRatio="none" height="150"><path d="M0 60 C80 10 160 110 260 60 S380 20 400 50 V160 H0Z" fill="none" style="fill:var(--w1)"/></svg>
+    <svg class="w2" viewBox="0 0 400 130" preserveAspectRatio="none" height="110"><path d="M0 70 C90 20 170 120 270 60 S370 30 400 60 V130 H0Z" style="fill:var(--w2)"/></svg>
+    <h1 id="aT">Bon retour</h1><p id="aS">Reprenez là où vous vous êtes arrêté.</p>
+  </div>
+  <div class="form">
+    <input class="field" id="nm" placeholder="Prénom" style="display:none" autocomplete="given-name">
+    <input class="field" placeholder="E-mail" type="email" autocomplete="email">
+    <input class="field" placeholder="Mot de passe" type="password" autocomplete="current-password">
+    <div id="su" style="display:none"><label class="mute" for="by">Année de naissance</label><input class="field" id="by" type="number" inputmode="numeric" min="1900" max="2100" placeholder="AAAA" autocomplete="bday-year"><div id="par" style="display:none"><div class="mute">Vous avez moins de 15 ans : l’accord d’un parent ou tuteur est nécessaire.</div><input class="field" id="pe" type="email" placeholder="E-mail du parent ou tuteur"><label class="chk"><input type="checkbox" id="pc"> Mon parent ou tuteur a donné son accord.</label></div><label class="chk"><input type="checkbox" id="c1"> <span>J’ai lu et j’accepte les <a href="cgu.html">CGU</a> et la <a href="confidentialite.html">politique de confidentialité</a>.</span></label><label class="chk"><input type="checkbox" id="c2"> Je souhaite recevoir les nouveautés d’Ola par e-mail (facultatif).</label><div id="er" role="alert" class="err"></div></div>
+    <button class="btn" id="go">Se connecter</button>
+    <div class="center" style="margin-top:14px">ou continuer avec</div>
+    <div class="soc"><button aria-label="Google">G</button><button aria-label="Facebook">f</button><button aria-label="Apple"></button></div>
+    <div class="center"><span id="sw">Nouveau ici ?</span> <button class="link" id="tg">Créer un compte</button></div>
+  </div>
+</section>
+</div>
+<script src="js/core.js"></script>
+<script src="js/consent.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/connexion.js"></script>
+</body>
+</html>

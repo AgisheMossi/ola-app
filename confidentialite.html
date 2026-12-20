@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ola – Politique de confidentialité</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#4f46e5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/logo.css">
+</head>
+<body>
+<a class="skip" href="#view">Aller au contenu</a>
+<div id="app" style="max-width:720px">
+<main class="legal" id="view" tabindex="-1" style="padding:20px">
+<div class="logo sym" role="img" aria-label="Ola" style="width:44px"></div>
+<h1>Politique de confidentialité</h1>
+<div class="note">Document modèle fourni avec le prototype. Il doit être complété avec vos informations réelles et relu par un juriste avant toute mise en ligne. Les zones surlignées sont à renseigner.</div>
+<h2>Responsable du traitement</h2><p><mark>[À COMPLÉTER : identité et contact de l’éditeur, et du délégué à la protection des données si désigné]</mark>.</p><h2>Principe : le strict nécessaire</h2><p>Cette version du prototype fonctionne entièrement dans votre navigateur. Elle ne contient aucun serveur : vos réponses, votre progression et vos réglages restent sur votre appareil (stockage local). Aucune statistique d’usage ni publicité n’est utilisée. Le mot de passe saisi à la connexion n’est ni enregistré ni transmis.</p><h2>Données et finalités</h2><table><tr><th>Donnée</th><th>Finalité</th><th>Base légale</th><th>Durée</th></tr><tr><td>Progression, favoris, réglages, choix du sondage</td><td>Faire fonctionner l’application</td><td>Exécution du service</td><td>Jusqu’à suppression par vos soins</td></tr><tr><td>Preuve d’acceptation des CGU, indicateur « mineur de moins de 15 ans »</td><td>Respect des obligations légales</td><td>Obligation légale / intérêt légitime</td><td>Idem</td></tr><tr><td>Préférence « nouveautés par e-mail »</td><td>Envoi de communications</td><td>Consentement (facultatif)</td><td>Jusqu’au retrait</td></tr></table><p><mark>[À COMPLÉTER : Si vous ajoutez des comptes en ligne : listez ici les données collectées côté serveur (e-mail, prénom, progression…), les destinataires, les durées de conservation et les éventuels transferts hors UE.]</mark></p><h2>Outils et services tiers</h2><table><tr><th>Outil</th><th>Rôle</th><th>Données transmises</th><th>Condition</th></tr><tr><td>Google Fonts</td><td>Police Outfit</td><td>Adresse IP, navigateur</td><td>Chargé uniquement si vous l’acceptez dans le bandeau cookies</td></tr><tr><td>Reconnaissance vocale du navigateur (Web Speech API)</td><td>Exercice de prononciation</td><td>Votre voix peut être envoyée au fournisseur du navigateur (ex. Google dans Chrome)</td><td>Un avertissement s’affiche avant la première utilisation</td></tr><tr><td>Synthèse vocale du navigateur</td><td>Lecture audio des mots</td><td>Selon la voix du système</td><td>—</td></tr></table><h2>Vos droits</h2><p>Accès, rectification, effacement, limitation, opposition, portabilité, directives après décès. Dans l’application, Profil, « Mes données et confidentialité » permet de télécharger vos données (JSON) et de tout supprimer. Pour toute demande : <mark>[À COMPLÉTER : e-mail de contact RGPD]</mark>. Vous pouvez aussi saisir la CNIL (cnil.fr).</p><h2>Mineurs</h2><p>Sous 15 ans, l’accord d’un parent ou tuteur est requis pour créer un compte. Dans ce prototype, cet accord est déclaratif et n’est pas vérifié. <mark>[À COMPLÉTER : Précisez le mécanisme de vérification retenu en production.]</mark></p>
+<hr><p><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgu.html">CGU</a> · <a href="cookies.html">Cookies</a> · <a href="licences.html">Licences</a></p><p><button class="link" id="ckb">Gérer mes cookies</button> · <a href="accueil.html">Retour à l’application</a></p>
+</main>
+</div>
+<script src="js/core.js"></script>
+<script src="js/consent.js"></script>
+<script>document.getElementById("ckb").onclick=()=>OlaConsent.open()</script>
+</body>
+</html>

@@ -1,95 +1,19 @@
-🌊 Ola
+# Ola — Phase 0 starter pack
 
-Learn without borders.
+Ce dossier constitue le premier livrable de cadrage. Il ne contient ni clés secrètes, ni projet Supabase déjà créé, ni application Flutter compilée.
 
-Ola est une application mobile internationale d’apprentissage des langues destinée aux personnes parlant français ou anglais.
+## Contenu
+- `docs/DECISIONS.md` : décisions techniques et contraintes du projet.
+- `docs/PHASE0_CHECKLIST.md` : étapes de préparation adaptées à un travail depuis iPhone.
+- `docs/PROTOTYPE_AUDIT.md` : constats vérifiés dans l'archive originale.
+- `supabase/migrations/0001_initial_schema.sql` : première proposition de schéma SQL avec RLS, à relire avant exécution.
+- `prototype/ola-app-original.zip` : copie intacte de l'archive reçue.
 
-Son objectif est de rendre l’apprentissage des langues accessible grâce à des parcours progressifs, des exercices interactifs, la prononciation et la révision espacée.
+## Ordre recommandé
+1. Créer/valider le compte GitHub et créer un dépôt privé `ola`.
+2. Importer le prototype original dans ce dépôt sans le modifier.
+3. Créer un projet Supabase en région Frankfurt (`eu-central-1`) ou Paris (`eu-west-3`) — choisir définitivement avant création.
+4. Exécuter le SQL dans un projet de développement uniquement après revue.
+5. Créer ensuite le squelette Flutter dans le dépôt.
 
-🌍 Langues
-
-Langues de départ
-
-* Français
-* English
-
-Première langue enseignée
-
-* Espagnol international neutre
-* Niveau A1
-
-D’autres langues seront ajoutées progressivement.
-
-📱 Plateforme
-
-* Android en priorité.
-* Flutter.
-* Interface française et anglaise.
-* Détection automatique de la langue de l’appareil.
-* Fonctionnement hors ligne avec synchronisation.
-
-✨ Fonctionnalités prévues
-
-* Comptes utilisateurs sécurisés.
-* Synchronisation entre appareils.
-* Flashcards.
-* Quiz.
-* Dialogues interactifs.
-* Exercices de prononciation.
-* Dictées.
-* Révision espacée.
-* Progression et statistiques.
-* Objectifs quotidiens.
-* Badges et récompenses.
-
-🛠️ Technologies
-
-Composant	Technologie
-Application mobile	Flutter
-Backend	Supabase
-Base de données	PostgreSQL
-Authentification	Supabase Auth
-Versionnement	GitHub
-Notifications	Firebase Cloud Messaging
-
-🎨 Identité visuelle
-
-* Indigo : #4f46e5
-* Rose : #ec7fe0
-* Bleu nuit : #1b1470
-* Fond clair : #f4f4fb
-* Police : Outfit
-
-🔐 Confidentialité
-
-Ola est conçu avec une attention particulière à la sécurité, à la confidentialité, à la protection des mineurs et à l’accessibilité.
-
-Les exigences applicables comprennent notamment le RGPD, le UK GDPR, le CCPA/CPRA et les réglementations canadiennes pertinentes.
-
-🚧 État du développement
-
-Projet en phase 0 : préparation des fondations techniques.
-
-Les fonctionnalités décrites sont des objectifs de développement et ne sont pas toutes disponibles actuellement.
-
-💰 Budget
-
-Budget initial : 0 €.
-
-Priorité aux technologies gratuites et aux services disposant de quotas gratuits.
-
-📂 Organisation
-
-* docs/ : documentation et décisions.
-* prototype/ : prototype web original.
-* supabase/ : base de données et migrations.
-* lib/ : futur code Flutter.
-* test/ : tests automatisés.
-
-📜 Licence
-
-Projet propriétaire. Toute distribution ou réutilisation doit être autorisée par le propriétaire du projet.
-
-⸻
-
-Ola — Learn without borders.
+Ne jamais publier une clé `service_role`, un mot de passe, un jeton ou un fichier `.env` dans GitHub.

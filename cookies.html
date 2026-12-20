@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ola – Politique de cookies et stockage local</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#4f46e5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/logo.css">
+</head>
+<body>
+<a class="skip" href="#view">Aller au contenu</a>
+<div id="app" style="max-width:720px">
+<main class="legal" id="view" tabindex="-1" style="padding:20px">
+<div class="logo sym" role="img" aria-label="Ola" style="width:44px"></div>
+<h1>Politique de cookies et stockage local</h1>
+<div class="note">Document modèle fourni avec le prototype. Il doit être complété avec vos informations réelles et relu par un juriste avant toute mise en ligne. Les zones surlignées sont à renseigner.</div>
+<h2>Ce que nous utilisons</h2><table><tr><th>Nom</th><th>Type</th><th>Finalité</th><th>Durée</th><th>Accord requis</th></tr><tr><td>ola (stockage local)</td><td>Essentiel</td><td>Mémoriser progression, réglages, langue et thème</td><td>Jusqu’à suppression</td><td>Non</td></tr><tr><td>Choix cookies (dans « ola »)</td><td>Essentiel</td><td>Mémoriser votre choix</td><td>6 mois</td><td>Non</td></tr><tr><td>Google Fonts</td><td>Tiers, confort d’affichage</td><td>Charger la police Outfit</td><td>Selon Google</td><td><b>Oui</b></td></tr><tr><td>Cache hors ligne (service worker)</td><td>Essentiel</td><td>Utiliser l’application sans connexion</td><td>Jusqu’à suppression</td><td>Non</td></tr></table><h2>Votre choix</h2><p>Au premier affichage, un bandeau vous permet de tout refuser, tout accepter ou choisir, avec la même facilité. Votre choix est redemandé au bout de 6 mois. Vous pouvez le modifier à tout moment avec le bouton « Gérer mes cookies » ci-dessous ou dans le Profil. Refuser n’empêche pas d’utiliser Ola : une police système remplace Outfit.</p>
+<hr><p><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgu.html">CGU</a> · <a href="cookies.html">Cookies</a> · <a href="licences.html">Licences</a></p><p><button class="link" id="ckb">Gérer mes cookies</button> · <a href="accueil.html">Retour à l’application</a></p>
+</main>
+</div>
+<script src="js/core.js"></script>
+<script src="js/consent.js"></script>
+<script>document.getElementById("ckb").onclick=()=>OlaConsent.open()</script>
+</body>
+</html>
